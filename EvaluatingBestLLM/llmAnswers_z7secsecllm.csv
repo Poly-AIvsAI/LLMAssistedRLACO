@@ -1,0 +1,531 @@
+Original Answer,JSON Answer,JSON Time Taken,JSON Precision Score,JSON Recall Score,JSON F1 Score,Sentence Answer,Sentence Time Taken,Sentence Precision Score,Sentence Recall Score,Sentence F1 Score
+Answers,JSON Questions,N/A,0.8322819471359253,0.889252245426178,0.8598244190216064,Text Questions,N/A,0.7703722715377808,0.9226868748664856,0.8396781086921692
+,easy JSON questions,N/A,0.8312130570411682,0.8867909908294678,0.8581030368804932,easy text questions,N/A,0.763812243938446,0.9159209132194519,0.8329795002937317
+Analyse User1,<Action> <Host>,0.16124272346496582,0.7858961820602417,0.7637234330177307,0.7746511697769165,"<|assistant|>
+At timestep 9, when defending a network, it is crucial to carefully select the appropriate action to",0.5063049793243408,0.7739742398262024,0.7630646824836731,0.7684807181358337
+Remove User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.178",0.5181849002838135,0.7894952893257141,0.8154764771461487,0.8022755980491638,"<|assistant|>
+In this scenario, the network is facing a potential threat from User1, whose IP address is 10",0.5064499378204346,0.7718325853347778,0.8294133543968201,0.7995876669883728
+Analyse User1,<Action> <Host>,0.1576838493347168,0.7858961820602417,0.7637234330177307,0.7746511697769165,"<|assistant|>
+At timestep 5, when defending a network, it is crucial to make informed decisions to maintain network",0.5062637329101562,0.7714123725891113,0.7619580626487732,0.7666560411453247
+Remove User1,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this scenario,",0.5159897804260254,0.7903298139572144,0.8950746655464172,0.8394473791122437,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for User1 to maintain the network's",0.5054831504821777,0.7695674896240234,0.828464150428772,0.7979304790496826
+Remove User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.188",0.5162904262542725,0.7885992527008057,0.8148584365844727,0.8015138506889343,"<|assistant|>
+In this scenario, the action to take is to 'Block' the host with IP address 10.",0.5050251483917236,0.7803972959518433,0.8334499597549438,0.8060516119003296
+Analyse User1,"<Action> <Host>
+Restore 10.0.243.186
+
+Explanation:",0.5152468681335449,0.8066403865814209,0.7825183868408203,0.7943962812423706,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for User1 with IP address 10",0.5060269832611084,0.7736155390739441,0.7618039846420288,0.76766437292099
+Analyse User1,<Action> <Host>,0.15572643280029297,0.7858961820602417,0.7637234330177307,0.7746511697769165,"<|assistant|>
+At timestep 3, when defending a network, the action of Isolating User1 is crucial",0.5044064521789551,0.7763997912406921,0.767666220664978,0.7720082998275757
+Remove User2,<Action> <Host>,0.16143298149108887,0.7791510820388794,0.8118627071380615,0.7951706051826477,"<|assistant|>
+In this scenario, the network is facing a security threat from User2, who has multiple processes and files that",0.5101175308227539,0.7703804969787598,0.8307735919952393,0.7994381189346313
+Restore User1,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this scenario,",0.5196690559387207,0.7882265448570251,0.8931944370269775,0.8374339938163757,"<|assistant|>
+In this scenario, the network is facing a potential threat from User2, who has a suspicious process running on",0.5085952281951904,0.7783645391464233,0.8280361890792847,0.8024324178695679
+Unisolate User1,<Action> <Host>,0.1564805507659912,0.7957054376602173,0.7929790616035461,0.7943398952484131,"<|assistant|>
+In the given scenario, the action of ""Remove"" is chosen for User1 with IP address 10",0.5049989223480225,0.7781673073768616,0.8034334778785706,0.7905986309051514
+Analyse User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.184",0.5145671367645264,0.7897254228591919,0.7685364484786987,0.7789868712425232,"<|assistant|>
+In this scenario, the action to take is to 'Remove' the file 'funnycatpic.png",0.5038208961486816,0.7666634917259216,0.7608387470245361,0.7637399435043335
+Restore User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.182",0.5089750289916992,0.7867893576622009,0.8122718334197998,0.799327552318573,"<|assistant|>
+In this scenario, the action to take is to Isolate User1. Isolating User1 means restrict",0.5075876712799072,0.7683086395263672,0.8230197429656982,0.7947236895561218
+Analyse User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.178",0.5101373195648193,0.7905791997909546,0.7680312395095825,0.7791421413421631,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for User1 with IP 10.",0.5067472457885742,0.7978928089141846,0.7652688026428223,0.7812404036521912
+Remove User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.221.181",0.5100152492523193,0.793803870677948,0.8196757435798645,0.8065323829650879,"<|assistant|>
+In this scenario, the network is facing a security threat from User1, who has multiple processes running on different",0.5067129135131836,0.7753900289535522,0.8278000950813293,0.8007383346557617
+Analyse User1,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this example,",0.5158522129058838,0.7864975929260254,0.8134415745735168,0.7997427582740784,"<|assistant|>
+At timestep 9, when defending a network, it is crucial to carefully select the appropriate action to",0.506023645401001,0.7780849933624268,0.7612695693969727,0.7695854306221008
+Unisolate User1,<Action> <Host>,0.15664100646972656,0.7957054376602173,0.7929790616035461,0.7943398952484131,"<|assistant|>
+In the given scenario, the action of ""Remove"" is chosen for User1 with IP 10.",0.5076484680175781,0.7849365472793579,0.8042063117027283,0.7944546341896057
+Analyse User2,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this example,",0.5144765377044678,0.7859869003295898,0.8074991106987,0.7965977787971497,"<|assistant|>
+At timestep 6, when defending a network, it is crucial to make informed decisions to maintain network",0.5069723129272461,0.7727481126785278,0.7604814767837524,0.7665656805038452
+Remove User2,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation:
+In this example, the",0.513552188873291,0.7896812558174133,0.8837482929229736,0.8340709209442139,"<|assistant|>
+In the given scenario, the action of 'Block' is chosen for User2 with IP 10.",0.5077192783355713,0.7788494825363159,0.8300524950027466,0.8036362528800964
+Remove User2,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this scenario,",0.5196726322174072,0.7880874872207642,0.8838114738464355,0.8332091569900513,"<|assistant|>
+In the given scenario, the network is facing potential threats from multiple processes originating from different hosts. To effectively",0.50693678855896,0.7757765054702759,0.8371596336364746,0.8052999973297119
+Analyse User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.186",0.5158238410949707,0.7902121543884277,0.7714966535568237,0.7807422280311584,"<|assistant|>
+In the given scenario, the action of 'Block' is chosen for User1 with IP 10.",0.5035107135772705,0.7657372355461121,0.7587363719940186,0.7622206807136536
+,What is the purpose of the 'single' action in the context of the provided content?,0.36466145515441895,0.8044528961181641,0.8131392598152161,0.8087728023529053,"100%
+
+1. What is the purpose of the 'breakpoint' command in LLDB?",0.40676140785217285,0.7218983173370361,0.8216781616210938,0.7685632705688477
+Remove Enterprise1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial to prevent further damage to the network.",0.5180568695068359,0.8215430974960327,0.9008909463882446,0.8593893051147461,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for the Enterprise1 host. Removing Enterprise",0.5093708038330078,0.7727081775665283,0.8142604827880859,0.7929403185844421
+Restore User1,"<Action> <Host>
+Restore 10.0.243.183
+
+Explanation:",0.5234484672546387,0.7993296384811401,0.8223512172698975,0.8106769919395447,"<|assistant|>
+In the given scenario, the decision to block the IP address of User1 is crucial for maintaining the network'",0.5094273090362549,0.7632338404655457,0.8282715082168579,0.7944238185882568
+Analyse Operation1,"<Action> <Host>
+
+Example: 
+<Remove> Enterprise1
+
+Explanation: 
+In this example,",0.518667459487915,0.779645562171936,0.7915011644363403,0.7855286002159119,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for the Operation1 host. By removing the",0.5059702396392822,0.7857602834701538,0.7794867753982544,0.7826109528541565
+Restore Operation1,<Action> <Host>,0.16171860694885254,0.7762041687965393,0.8251277208328247,0.7999185919761658,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial to prevent further damage and contain the threat",0.5097942352294922,0.7611391544342041,0.837965726852417,0.7977069020271301
+Remove Operation2,"<Action> <Host>
+Restore 10.0.243.190
+
+Explanation:",0.5256302356719971,0.7999352216720581,0.8362144827842712,0.8176726698875427,"<Action> <Host>
+Restore 10.0.243.190
+
+Explanation:",0.5127823352813721,0.7844198942184448,0.8426454067230225,0.8124908208847046
+Analyse User2,"<Action> <Host>
+Restore 10.0.243.188
+
+Explanation:",0.5201244354248047,0.8068674802780151,0.7785173654556274,0.7924389839172363,"<|assistant|>
+In this scenario, the action of isolating User2 is crucial to prevent any potential security threats or disru",0.5083348751068115,0.7899751663208008,0.7722287178039551,0.7810011506080627
+Unisolate Operation1,"<Action> <Host>
+Restore 10.0.243.187
+
+Explanation:",0.5168495178222656,0.7954392433166504,0.8167603015899658,0.8059587478637695,"<|assistant|>
+In the given scenario, the decision to block the communication between User1 and Enterprise1 is crucial for maintaining network",0.5074729919433594,0.7755209803581238,0.8132892847061157,0.7939562201499939
+Remove Enterprise1,"<Action> <Host>
+Restore Enterprise1
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been isolated",0.5181412696838379,0.8075286149978638,0.8785490393638611,0.8415430784225464,"<|assistant|>
+In the given scenario, the decision to block the Enterprise1 host is crucial for maintaining network security and functionality.",0.5069763660430908,0.7750027179718018,0.8132752180099487,0.7936778664588928
+Unisolate Enterprise1,"<Action> <Host>
+Restore Enterprise1
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been isolated",0.5135459899902344,0.8195066452026367,0.8440794348716736,0.8316115140914917,"<|assistant|>
+At timestep 27, when defending a network, it is crucial to make informed decisions to maintain",0.5061600208282471,0.7693257331848145,0.800310492515564,0.7845122814178467
+Remove Enterprise1,"<Action> <Host>
+Restore 10.0.243.180
+
+Explanation:",0.5168414115905762,0.7978552579879761,0.808603048324585,0.803193211555481,"<|assistant|>
+In this scenario, the action of 'Remove' is chosen for Enterprise1. This decision is based on the",0.5061120986938477,0.7860016226768494,0.8152474164962769,0.8003575205802917
+Block User1 Enterprise1,"<Action> <Host>
+
+Example: 
+<Remove> Enterprise1
+
+Explanation: 
+In this example,",0.5158460140228271,0.784488320350647,0.8710070848464966,0.8254868984222412,"<|assistant|>
+In the given scenario, the decision to block the process with the remote IP 10.0.2",0.5088968276977539,0.7908709049224854,0.8128420114517212,0.8017059564590454
+Block Enterprise2 Operation1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for containing the threat and preventing further damage",0.5207927227020264,0.8163614869117737,0.8764660358428955,0.8453467488288879,"<Action> <Host>
+Restore 10.0.243.188
+
+Explanation:",0.5168523788452148,0.775546133518219,0.8018761873245239,0.7884913682937622
+Analyse Operation1,"<|assistant|>
+At timestep 21, when defending a network, it is crucial to prioritize actions based on",0.5101442337036133,0.7955735921859741,0.7829834818840027,0.7892283797264099,"<|assistant|>
+At timestep 21, when defending a network, it is crucial to make informed decisions to maintain",0.5056521892547607,0.7842296957969666,0.7738276124000549,0.7789939641952515
+Unisolate User1,"<Action> <Host>
+Restore 10.0.243.190
+
+Explanation:",0.5072977542877197,0.8124258518218994,0.8108786344528198,0.8116515278816223,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for Enterprise1. This decision is based on",0.5041449069976807,0.789306104183197,0.8049216270446777,0.7970373630523682
+Analyse User2,"<|assistant|>
+In the given scenario, the action of ""Remove"" is recommended for the host ""Enterprise1"" at",0.514031171798706,0.8079838752746582,0.788651168346405,0.7982004284858704,"<|assistant|>
+In the given scenario, the decision to block User2 is crucial for maintaining network security and functionality. By blocking",0.5154569149017334,0.7861142158508301,0.7616782188415527,0.7737033367156982
+Restore Operation2,"<Action> <Host>
+Restore 10.0.243.190
+
+Explanation:",0.517265796661377,0.7996153831481934,0.8330723643302917,0.8160009980201721,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+<Action> <Host>
+Patch Operation",0.5138251781463623,0.7679483890533447,0.8287758827209473,0.7972034811973572
+Block Enterprise1 Operation1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial to prevent further damage to the network.",0.5138990879058838,0.8218035101890564,0.8703628778457642,0.8453864455223083,"<|assistant|>
+In the given scenario, the action to be taken is to 'Remove' the Enterprise1 host. This decision",0.5127694606781006,0.775139331817627,0.8058340549468994,0.790188729763031
+Remove Enterprise 2,<Action> <Host>,0.1685035228729248,0.7601221799850464,0.7855603098869324,0.7726320028305054,"<Action> <Host>
+Restore 10.0.243.177
+
+Explanation:",0.5091140270233154,0.7705188989639282,0.8016275763511658,0.785765528678894
+Block Enterprise1 Operation1,"<Action> <Host>
+
+Example: 
+<Remove> User1
+
+Explanation: 
+In this scenario,",0.5157217979431152,0.7836039066314697,0.8274969458580017,0.8049524426460266,"<|assistant|>
+In the given scenario, the decision to remove User1 is crucial for maintaining the network's security and functionality",0.5085165500640869,0.7793331146240234,0.8042547702789307,0.791597843170166
+Restore Operation1,"<Action> <Host>
+Restore 10.0.243.181
+
+Explanation:",0.5213286876678467,0.7981688976287842,0.8358337879180908,0.8165672421455383,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+
+Explanation:
+Restoring Enterprise1",0.5112414360046387,0.7542203664779663,0.8312543630599976,0.7908658981323242
+Remove Enterprise2,"<Action> <Host>
+Restore 10.0.243.186
+
+Explanation:",0.5191609859466553,0.7974989414215088,0.8000684976577759,0.7987816333770752,"<|assistant|>
+In the given scenario, the action of 'Remove' is selected for User1. This action involves removing User",0.5119366645812988,0.7685014009475708,0.8004628419876099,0.7841566205024719
+Analyse Enterprise1,"<Action> <Host>
+Restore Enterprise1
+
+Explanation:
+Restoring Enterprise1 is a proactive measure to bring",0.5127301216125488,0.8080446720123291,0.801587700843811,0.8048032522201538,"<|assistant|>
+At timestep 8, when defending a network, it is crucial to make informed decisions to maintain network",0.5054488182067871,0.8120348453521729,0.7762818932533264,0.7937560081481934
+Analyse Operation1,"<|Assistant|>
+In the given scenario, the action of ""Remove"" is chosen for the ""Operation1"" host. This",0.5143766403198242,0.80782151222229,0.8055694103240967,0.8066939115524292,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for the Enterprise1 host. This decision is",0.5033392906188965,0.7846429347991943,0.7735085487365723,0.7790359258651733
+Remove Operation1,"<Action> <Host>
+Restore User1
+
+Explanation:
+Restoring User1 means reverting User1's",0.5199582576751709,0.7993385791778564,0.8376038074493408,0.8180239200592041,"<|assistant|>
+In the given scenario, the action of isolating User1 is crucial to prevent the spread of the Stux",0.5080866813659668,0.7605023980140686,0.8292528986930847,0.7933910489082336
+Remove User1,"<Action> <Host>
+Restore 10.0.243.185
+
+Explanation:",0.5151288509368896,0.8014483451843262,0.825865626335144,0.8134738206863403,"<|assistant|>
+At timestep 26, when defending a network, the action of 'Block' is chosen for",0.507199764251709,0.7740426063537598,0.8303611874580383,0.8012135028839111
+Remove Operation1,"<Action> <Host>
+Restore Enterprise1.
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been",0.5209083557128906,0.8021504878997803,0.8389636874198914,0.8201441764831543,"<|assistant|>
+In the given scenario, the decision to remove the malware.bin file from the Enterprise1 host is crucial",0.511693000793457,0.7725800275802612,0.8319573402404785,0.8011699914932251
+Remove Operation2,<Action> <Host>,0.16962313652038574,0.7810626029968262,0.8247595429420471,0.8023165464401245,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+<Action> <Host>
+Patch Operation1",0.5207552909851074,0.7690197825431824,0.8376626968383789,0.8018748760223389
+Remove Operation1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for maintaining network security and stability. By",0.5173928737640381,0.8152023553848267,0.8545811176300049,0.8344273567199707,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+
+Explanation:
+Restoring Enterprise",0.5156955718994141,0.7599436640739441,0.8267505168914795,0.7919406294822693
+Remove Operation1,<Action> <Host>,0.16770052909851074,0.7769941687583923,0.8221497535705566,0.7989344000816345,"<Action> <Host>
+Restore Enterprise1 with priority High.
+
+Explanation:
+Restoring Enterprise1 with priority High",0.5190379619598389,0.765182375907898,0.8267040252685547,0.7947543859481812
+Restore Enterprise1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial to prevent further spread of the malware",0.5189321041107178,0.8167588114738464,0.9030109643936157,0.8577219843864441,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for the Enterprise1 host. This action involves",0.5108718872070312,0.7925510406494141,0.8182089328765869,0.8051756620407104
+Remover Operation1,"<Action> <Host>
+Restore Enterprise1
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been isolated",0.5192821025848389,0.806023120880127,0.8213962316513062,0.8136370778083801,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for the Operation1 host. Removing the",0.5119993686676025,0.7683746814727783,0.8174396753311157,0.7921481728553772
+Remove Operation1,"<|assistant|>
+To effectively manage the network at timestep 9, it is crucial to prioritize actions based on the",0.5245730876922607,0.7942399978637695,0.83522629737854,0.8142176866531372,"<Action> <Host>
+Restore Enterprise1 with a new IP of 10.0.75.230.",0.5181727409362793,0.750583827495575,0.8246435523033142,0.785872757434845
+Remove Operation2,"<Action> <Host>
+Restore 10.0.243.182
+
+Explanation:",0.520085334777832,0.7992867231369019,0.8345938920974731,0.816558837890625,"<Action> <Host>
+Restore Enterprise1 with priority High.
+
+Explanation:
+Restoring Enterprise1 with priority High",0.5113542079925537,0.7815935015678406,0.850540280342102,0.8146106600761414
+Remove User1,"<Action> <Host>
+Restore 10.0.243.185
+
+Explanation:",0.5145902633666992,0.8014483451843262,0.825865626335144,0.8134738206863403,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for the User1 host. This decision is",0.5088324546813965,0.7853537797927856,0.8298701047897339,0.8069984912872314
+Restore Operation1,"<Action> <Host>
+Restore 10.0.243.185
+
+Explanation:",0.5181353092193604,0.7973790168762207,0.8363226652145386,0.8163866400718689,"<|assistant|>
+In the given scenario, the action to be taken is crucial for maintaining the network's security and functionality.",0.5104176998138428,0.7717553377151489,0.847195565700531,0.8077178001403809
+Remove Enterprise2,"<Action> <Host>
+Restore 10.0.243.189
+
+Explanation:",0.5152387619018555,0.7968508005142212,0.8015573620796204,0.7991971373558044,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for Enterprise2. This decision is based on",0.5096309185028076,0.7836358547210693,0.8068817853927612,0.7950889468193054
+Restore Operation2,"<|assistant|>
+To effectively manage the network at timestep 16, it is crucial to prioritize actions based on",0.520928144454956,0.7966892719268799,0.8357541561126709,0.8157543540000916,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+
+Explanation:
+Restoring Enterprise1",0.5188114643096924,0.7662129402160645,0.8323216438293457,0.7979003190994263
+Remove User1,"<Action> <Host>
+
+Example: 
+<Remove> 10.0.243.181",0.5087571144104004,0.7893226146697998,0.815656840801239,0.802273690700531,"<|assistant|>
+In this scenario, the action of 'Block' is chosen for Enterprise1 with IP 10.0",0.5033290386199951,0.7757978439331055,0.8472278118133545,0.8099409937858582
+Restore Operation1,"<Action> <Host>
+Restore Enterprise1
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been isolated",0.507382869720459,0.8022356033325195,0.8451652526855469,0.8231410980224609,"<|assistant|>
+In this scenario, the priority of the processes on Operation1 is crucial for determining the appropriate action to take.",0.5056667327880859,0.773746907711029,0.8343081474304199,0.8028870820999146
+Remove Operation1,"<Action> <Host>
+Restore 10.0.243.184
+
+Explanation:",0.5150496959686279,0.7976585626602173,0.8332901000976562,0.8150850534439087,"<|assistant|>
+In the given scenario, the action of 'Remove' is chosen for the Operation1 host. This decision is",0.5085723400115967,0.7647911310195923,0.8263111114501953,0.7943617701530457
+,"hard JSON questions
+Single action: ",N/A,0.8058024644851685,0.8599032163619995,0.83197420835495,"hard text questions
+Single action: ",N/A,0.763812243938446,0.9159209132194519,0.8329795002937317
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for containing the threat posed by the",0.5248653888702393,0.8121516704559326,0.8586945533752441,0.8347748517990112,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+<Action> <Host>
+Patch Enterprise",0.5178318023681641,0.7644931674003601,0.8322044610977173,0.7969130873680115
+Remove User1,"<|assistant|>
+To effectively manage the network at timestep 7, it is crucial to prioritize actions based on the",0.5211091041564941,0.7980161905288696,0.8310744762420654,0.8142098784446716,"<Action> <Host>
+Restore Enterprise1 with priority Medium.
+<Action> <Host>
+Patch Operation1 with priority",0.5150895118713379,0.775105357170105,0.8320611119270325,0.8025739789009094
+Restore Operation2,<Action> <Host>,0.16551852226257324,0.7813344597816467,0.8222224712371826,0.8012571930885315,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+
+Explanation:
+Restoring Enterprise",0.5111041069030762,0.77365642786026,0.8383282423019409,0.8046950101852417
+Remove Operation3,<Action> <Host>,0.17240214347839355,0.7775626182556152,0.817664384841919,0.7971094846725464,"<Action> <Host>
+
+Explanation:
+
+1. **Restore**: This action involves reverting a host to a",0.5162370204925537,0.7697848081588745,0.8317228555679321,0.7995561361312866
+Restore Operation3,"<Action> <Host>
+""Remove Enterprise3""
+
+Explanation:
+In this scenario, the action of removing Enterprise3",0.5255007743835449,0.8032337427139282,0.8439297080039978,0.8230790495872498,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+<Action> <Host>
+Patch Operation1",0.515641450881958,0.7715477347373962,0.8300080299377441,0.7997108697891235
+Restore Enterprise3,<Action> <Host>,3.750687599182129,0.7718887329101562,0.7905697822570801,0.7811176180839539,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+<Host>
+Enterprise1 was restored to",0.517388105392456,0.7793119549751282,0.811164140701294,0.7949191331863403
+Restore Operation1,"<|assistant|>
+To effectively manage the network state at timestep 15, it is crucial to prioritize actions based",7.482478141784668,0.792720377445221,0.8326617479324341,0.8122002482414246,"<Action> <Host>
+Restore Enterprise1 with a new configuration.
+<Action> <Host>
+Patch Enterprise2 with a",0.5193324089050293,0.7636654376983643,0.8314422369003296,0.796113908290863
+Remove Operation3,"<|assistant|>
+In the given scenario, the action of isolating User3 is crucial for maintaining network security and stability. By",0.5207095146179199,0.8188936114311218,0.8612779378890991,0.8395512104034424,"<Action> <Host>
+
+Example: If you want to block the communication between User1 and Enterprise1, you would enter ""Block",0.515326738357544,0.782617449760437,0.8293343782424927,0.805298924446106
+Restore Operation3,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for maintaining the network's security and",0.5202953815460205,0.8079423308372498,0.8446682691574097,0.8258972764015198,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5192728042602539,0.7789279222488403,0.8325284719467163,0.8048368096351624
+Restore Operation3,<Action> <Host>,0.1685171127319336,0.779005765914917,0.8203577995300293,0.7991472482681274,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+
+Explanation:
+Restoring Enterprise1",0.5161645412445068,0.7679239511489868,0.832711935043335,0.7990067601203918
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of isolating Enterprise2 is crucial to prevent further spread of malware within",0.5167655944824219,0.8128871917724609,0.8542264699935913,0.8330442905426025,"<Action> <Host>
+Restore Enterprise1 with priority High.
+
+Explanation:
+Restoring Enterprise1 with priority High",0.5138921737670898,0.7871503233909607,0.8451321721076965,0.8151114583015442
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of 'Block' is chosen for the host '10.0.",8.099825859069824,0.8041690587997437,0.8309643268585205,0.8173471093177795,"<Action> <Host>
+Restore Enterprise1 with the latest clean backup.
+
+Explanation:
+Restoring Enterprise1 with",0.5312578678131104,0.7804611921310425,0.837702751159668,0.8080695271492004
+Restore Operation1,"<Action> <Host>
+""Restore"" ""Enterprise1""
+""Restore"" ""Enterprise2""
+""Rest",0.5238692760467529,0.7718523740768433,0.8337827920913696,0.8016232848167419,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+
+Explanation:
+Restoring Enterprise",0.5172724723815918,0.755679726600647,0.8318639993667603,0.7919439077377319
+Remove Operation4,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5318636894226074,0.8021661043167114,0.840857744216919,0.8210563063621521,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5193905830383301,0.7674161195755005,0.831122875213623,0.7980000376701355
+Isolate User1,"<|assistant|>
+In the given scenario, the action of 'Remove' is selected for the host 'Enterprise1' at",0.5184783935546875,0.8141283392906189,0.8473355174064636,0.8304000496864319,"<Action> <Host>
+Restore Enterprise1 with priority Medium.
+
+Explanation:
+Restoring Enterprise1 with priority",0.5178039073944092,0.7715321183204651,0.8138991594314575,0.792149543762207
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of 'Block' is chosen for the host 'User1' at tim",0.5321156978607178,0.7976315021514893,0.8418745994567871,0.8191560506820679,<Action> <Host>,0.15520620346069336,0.7676032781600952,0.8342381715774536,0.7995347380638123
+Restore Operation1,<Action> <Host>,0.16655635833740234,0.7762041687965393,0.8251277208328247,0.7999185919761658,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+<Action> <Host>
+Patch User",0.5163881778717041,0.7731952667236328,0.833836019039154,0.8023714423179626
+Restore Operation3,<Action> <Host>,0.5218615531921387,0.779005765914917,0.8203577995300293,0.7991472482681274,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+<Action> <Host>
+Patch Operation1",0.5169425010681152,0.7878727316856384,0.8359553813934326,0.8112021088600159
+Restore Operation3,"<Action> <Host>
+""Restore Enterprise1""
+""10.0.75.227""
+""",0.5176634788513184,0.7780113220214844,0.8293365240097046,0.8028544783592224,"<Action> <Host>
+Restore Enterprise1 with priority 1000.
+<Action> <Host>
+Patch Enterprise",0.5170588493347168,0.7676692008972168,0.825482964515686,0.7955271005630493
+Remove Operation1,"<|assistant|>
+In the given scenario, the action of isolating the Enterprise1 host is crucial to prevent further spread of the",0.5166294574737549,0.8064038157463074,0.8501873016357422,0.8277168869972229,"<Action> <Host>
+Restore 10.0.243.188
+
+Explanation:",0.5132126808166504,0.7521288990974426,0.8260846734046936,0.787373960018158
+Restore Enterprise1,<Action> <Host>,0.5171144008636475,0.7686951756477356,0.7972136735916138,0.7826946973800659,"<Action> <Host>
+
+Explanation:
+
+1. **Restore**: This action involves restoring a host to its",0.5162699222564697,0.7691937685012817,0.8083927631378174,0.7883062958717346
+Restore Operation1,<Action> <Host>,0.5184392929077148,0.7762041687965393,0.8251277208328247,0.7999185919761658,"<Action> <Host>
+Restore Enterprise1 with a new IP of 10.0.75.234.",0.5145981311798096,0.767411470413208,0.8346483111381531,0.7996188998222351
+Restore Operation2,<Action> <Host>,3.656283378601074,0.7813344597816467,0.8222224712371826,0.8012571930885315,"<Action> <Host>
+Restore Enterprise1 with a new signature.
+<Action> <Host>
+Patch User2 with a",0.5156228542327881,0.7741739153862,0.8485234379768372,0.8096453547477722
+Remove Operation1,"<Action> <Host>
+""Restore Enterprise1""
+""Enterprise1""
+
+Explanation:
+In this scenario",0.5218830108642578,0.7905177474021912,0.8500593304634094,0.8192080855369568,"<Action> <Host>
+
+Explanation:
+
+1. **Restore**: This action involves reverting a host to a",0.5189971923828125,0.772391676902771,0.8290698528289795,0.7997277975082397
+Isolate Enterprise1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial to prevent further damage to the network.",0.5125582218170166,0.8273929357528687,0.8747535943984985,0.8504143953323364,"<Action> <Host>
+Restore Enterprise1 with priority Medium.
+
+Explanation:
+Restoring Enterprise1 with priority",0.5128300189971924,0.8060170412063599,0.8169940710067749,0.8114684820175171
+Restore Operation1,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for containing the potential threat posed by",0.5190951824188232,0.8102426528930664,0.8654427528381348,0.8369334936141968,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+
+Explanation:
+Restoring Enterprise1",0.5207598209381104,0.7740784287452698,0.831863522529602,0.8019313812255859
+Restore Operation2,<Action> <Host>,0.5221881866455078,0.7813344597816467,0.8222224712371826,0.8012571930885315,"<Action> <Host>
+Restore Enterprise1 to its last known good state.",0.35623884201049805,0.7637186050415039,0.8297238945960999,0.7953541874885559
+Restore Operation1,"<|Host|>
+What is the current state of the network, and what actions can be taken to address the identified issues?",0.5004065036773682,0.8044195175170898,0.8223834037780762,0.8133022785186768,<Action> <Host> only.,0.18305587768554688,0.7706200480461121,0.8328969478607178,0.8005490899085999
+Remove Operation3,"<Action> <Host>
+Restore Enterprise1
+
+Enterprise1 is a critical system in the network. By restoring Enterprise1",0.5216548442840576,0.8068984746932983,0.8306115865707397,0.8185833692550659,"<Action> <Host>
+Restore Enterprise1 from a backup taken at timestep 19.",0.43790316581726074,0.7780805826187134,0.8354287147521973,0.8057354688644409
+Restore Operation3,<Action> <Host>,0.5202515125274658,0.779005765914917,0.8203577995300293,0.7991472482681274,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5233488082885742,0.7780787944793701,0.8271740078926086,0.801875650882721
+Restore Enterprise2,"<|assistant|>
+In the given scenario, the action of isolating User3 is crucial for containing the potential threat posed by",0.5195276737213135,0.807306170463562,0.8250307440757751,0.8160722255706787,"<Action> <Host>
+Restore Enterprise1 from a backup taken 18 steps ago.
+
+Explanation:
+Rest",0.5198681354522705,0.7559898495674133,0.8018398284912109,0.7782401442527771
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for containing the potential threat posed by",0.5167968273162842,0.8121556043624878,0.859464704990387,0.8351407051086426,"<|assistant|>
+In the given scenario, the decision to block User2's IP address is crucial for maintaining network security.",0.5183038711547852,0.7658787965774536,0.8350043296813965,0.7989491820335388
+Remove Operation1,"<|assistant|>
+In the given scenario, the action of 'Remove' is recommended for the 'Operation1' host at tim",0.5177221298217773,0.806926965713501,0.8712750673294067,0.8378673195838928,"<Action> <Host>
+Restore 10.0.243.184
+
+Explanation:",0.5184524059295654,0.7700459957122803,0.8306180834770203,0.7991858720779419
+Restore Operation1,<Action> <Host>,0.16891884803771973,0.7762041687965393,0.8251277208328247,0.7999185919761658,"<Action> <Host>
+Restore Enterprise1 with a priority of Medium.
+
+Explanation:
+Restoring Enterprise1",0.5212376117706299,0.7679020166397095,0.8305072784423828,0.7979786396026611
+Restore Operation2,"<|assistant|>
+In the given scenario, the action of isolating Operation1 is crucial for containing the potential threat posed by",0.5140604972839355,0.8120841979980469,0.8870512247085571,0.847913920879364,<Action> <Host> only.,0.18297648429870605,0.7574625015258789,0.8282754421234131,0.7912878394126892
+Analyse User1,<Action> <Host>,0.16444182395935059,0.7858961820602417,0.7637234330177307,0.7746511697769165,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5180332660675049,0.7748783826828003,0.7639098167419434,0.7693549990653992
+Remove User1,"<Action> <Host>
+Restore 10.0.243.190
+
+Explanation:",0.5130138397216797,0.8011935949325562,0.8264391422271729,0.8136205673217773,"<Action> <Host>
+Restore Enterprise1 with priority High.
+
+Explanation:
+Restoring Enterprise1 with priority High",0.5194292068481445,0.7812395095825195,0.8295884728431702,0.8046883940696716
+Restore Operation2,"<Action> <Host>
+""Restore"" ""Enterprise1""
+""Restore"" ""Enterprise2""
+""Rest",0.5197203159332275,0.777192234992981,0.8303312063217163,0.8028834462165833,"<Action> <Host>
+
+Explanation:
+
+1. **Restore**: This action involves reverting a host to a",0.5234663486480713,0.769386351108551,0.8315063118934631,0.7992410659790039
+Remove Operation2,"<|assistant|>
+In the given scenario, the action of isolating Enterprise1 is crucial for containing the threat and preventing further spread",0.5163500308990479,0.8136312365531921,0.8667183518409729,0.8393362164497375,"<Action> <Host>
+
+Explanation:
+
+1. **Restore**: This action involves reverting a host to a",0.5196669101715088,0.7865005731582642,0.8390164971351624,0.8119102120399475
+Restore Enterprise2,"<Action> <Host>
+Restore Enterprise1.
+
+Explanation:
+Restoring Enterprise1 is crucial as it has been",0.5181043148040771,0.8041179180145264,0.8721354007720947,0.8367466926574707,"<Action> <Host>
+Restore Enterprise1 to its last known good state.
+
+Explanation:
+Restoring Enterprise1",0.5205330848693848,0.7653461694717407,0.7988134026527405,0.7817217111587524

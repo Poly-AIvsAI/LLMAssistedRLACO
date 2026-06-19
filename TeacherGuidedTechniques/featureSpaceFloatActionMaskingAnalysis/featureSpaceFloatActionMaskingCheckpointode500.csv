@@ -1,0 +1,67 @@
+# Explained class label: Remove User0
+# Class index: 21
+# Prediction confidence: 0.33657288551330566
+# Top-1 Label: Remove User0
+# Top-2 Label: Restore Op_Host1
+# Top-3 Label: Restore Enterprise2
+# Top-4 Label: UnIsolateHost Enterprise1
+# Top-1 Confidence: 0.33660000562667847
+# Top-2 Confidence: 0.329800009727478
+# Top-3 Confidence: 0.1324000060558319
+# Top-4 Confidence: 0.12950000166893005
+Feature,Weight
+User3Activity > 0.00,0.3103755966613823
+User3Compromised > 0.00,0.13387634785145192
+Enterprise1Compromised <= 0.00,0.09302590564717599
+Enterprise2Activity > 0.00,-0.092170110281587
+User0Activity <= 0.00,0.0912306214612761
+User0Isolated <= 0.00,-0.08608064886230295
+Enterprise1Isolated <= 0.00,-0.07825187929006576
+0.00 < User4Isolated <= 1.00,0.07031847583679188
+Op_Server0Activity > 0.00,-0.06887753908082406
+User4Compromised <= 0.00,0.06556477832128316
+User1Isolated <= 0.00,-0.06538437710858935
+Op_Server0Compromised <= 0.00,-0.05212582233748842
+Op_Host1Patched <= 0.00,-0.050928857278449646
+Enterprise1Activity <= 0.00,-0.0507885134866663
+Enterprise2Compromised > 0.00,-0.04668958879996473
+Enterprise0Isolated <= 0.00,-0.04597989736974892
+Op_Server0Isolated <= 0.00,0.04544266094862256
+User2Compromised <= 0.00,0.04470470632726761
+Enterprise0Activity > 0.00,0.04316135522789756
+User2Activity <= 0.00,0.0423231134782525
+User1Compromised <= 0.00,0.041220474726100666
+Enterprise0Compromised > 0.60,-0.04051017776448183
+User1Activity <= 0.00,-0.032509200149964536
+0.00 < Op_Host0Patched <= 0.30,-0.029378027984335142
+User3Patched <= 0.00,-0.028625354518430367
+User2Isolated <= 0.00,-0.027457332199214306
+User3Isolated > 0.00,0.02582100430008554
+Op_Host1Isolated <= 0.00,0.02505487497642883
+0.00 < User2Patched <= 0.30,0.021895147783322064
+Enterprise2Isolated <= 0.00,0.02073297023807699
+Op_Host0Isolated <= 0.00,0.018867756512788804
+Op_Host2Isolated <= 0.00,0.017350964417960805
+User1Patched <= 0.00,-0.01698122098902618
+Enterprise0Patched <= 0.00,-0.015491722558921731
+User4Patched > 0.10,0.011446904272009745
+User4Activity <= 0.00,-0.011288978538225266
+User0Patched <= 0.00,-0.010829958467861311
+Op_Server0Patched > 0.00,-0.009448369378119739
+Enterprise1Patched > 0.00,-0.008321982010780223
+Total Compromised > 0.23,-0.006682573256377725
+0.00 < DefenderIsolated <= 1.00,-0.00450964455588472
+0.24 < LLMFeature <= 0.42,0.004400663190514717
+Op_Host2Patched <= 0.00,-0.003722781680911978
+Enterprise2Patched <= 0.00,-0.003109385042374076
+Total Isolated > 0.23,0.00138876740544652
+DefenderPatched <= 0.00,0.0009579050250415531
+Op_Host2Activity <= 0.00,0.0
+DefenderActivity <= 0.00,0.0
+DefenderCompromised <= 0.00,0.0
+Op_Host0Activity <= 0.00,0.0
+Op_Host0Compromised <= 0.00,0.0
+Op_Host1Compromised <= 0.00,0.0
+Op_Host2Compromised <= 0.00,0.0
+User0Compromised <= 0.00,0.0
+Op_Host1Activity <= 0.00,0.0

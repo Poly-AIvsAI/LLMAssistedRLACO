@@ -1,0 +1,227 @@
+Original Answer,JSON Answer,JSON Time Taken,JSON Precision Score,JSON Recall Score,JSON F1 Score,Sentence Answer,Sentence Time Taken,Sentence Precision Score,Sentence Recall Score,Sentence F1 Score
+Answers,JSON Questions,N/A,0.8322820663452148,0.889252245426178,0.8598244786262512,Text Questions,N/A,0.7703722715377808,0.9226868748664856,0.8396781086921692
+,easy JSON questions,N/A,0.8312129974365234,0.8867907524108887,0.8581028580665588,easy text questions,N/A,0.763812243938446,0.9159209132194519,0.8329795002937317
+Analyse User1,"{""Action"": ""Allow"", ""Host"": ""User1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.9663841724395752,0.7971959114074707,0.8125994205474854,0.8048239350318909,"User1 | IP: 10.0.243.184, Priority: High, Isolated: No, Last Analy",0.2861814498901367,0.758120059967041,0.7586061954498291,0.7583630084991455
+Remove User1,"{""Action"": ""Remove"", ""Host"": ""User1"", ""IP"": ""10.0.243.178",0.2920076847076416,0.7833613157272339,0.8740763068199158,0.8262363076210022,"User1 | IP: 10.0.243.178, Priority: High, Isolated: No, Last Analy",0.28507351875305176,0.7880885601043701,0.8438211679458618,0.8150031566619873
+Analyse User1,"{""User1"": {""ip"": ""10.0.243.182"", ""Isolated"": true, ""LastAnaly",0.2897200584411621,0.7702909708023071,0.8191284537315369,0.7939594388008118,"User2 | IP: 10.0.243.183, Priority: High, Isolated: Yes, Last Analy",0.28531742095947266,0.7783380150794983,0.7715131640434265,0.774910569190979
+Remove User1,"{""Action"": ""Remove"", ""Host"": ""User1"", ""IP"": ""10.0.243.188",0.28864192962646484,0.7826611995697021,0.8742095232009888,0.8259061574935913,"User1 | IP: 10.0.243.188, Priority: High, Isolated: No, Last Analy",0.28455185890197754,0.7791585922241211,0.8323981761932373,0.8048989772796631
+Remove User1,"{""User1"": {""ip"": ""10.0.243.188"", ""Processes"": [{""remoteAddress"":",0.28682637214660645,0.7739368081092834,0.8918463587760925,0.8287186026573181,"User2 | IP: 10.0.243.188, Priority: High, Isolated: No, Last Analy",0.2861180305480957,0.7642381191253662,0.8302066326141357,0.7958576679229736
+Analyse User1,"{""User1"": {""ip"": ""10.0.243.186"", ""Isolate"": true, ""Priority"":",0.2890129089355469,0.7746821641921997,0.8187438249588013,0.796103835105896,"User2 | IP: 10.0.243.187, Priority: High, Isolated: No, Last Analy",0.28534531593322754,0.7717726230621338,0.7590958476066589,0.7653817534446716
+Analyse User1,"{""User1"": {""ip"": ""10.0.243.180"", ""Isolated"": true, ""LastAnaly",0.28807544708251953,0.7716795802116394,0.819412112236023,0.7948299050331116,"User2 | IP: 10.0.243.181, Priority: High, Isolated: No, Last Analy",0.28551340103149414,0.7718469500541687,0.7601140737533569,0.7659355998039246
+Remove User2,"{""User1"": {""ip"": ""10.0.243.185"", ""Processes"": [], ""Files"": [],",0.2970736026763916,0.7572189569473267,0.8789772391319275,0.8135678172111511,"User1 | Remove | Host: 10.0.243.185 | Action: 
+User2 | Allow",0.28505563735961914,0.7752946615219116,0.8453712463378906,0.8088179230690002
+Restore User1,"{""Action"": ""Remove"", ""Host"": ""User1"", ""Processes"": [{""remoteAddress"": ""10.0.22",0.28466272354125977,0.764666736125946,0.8789359927177429,0.8178291320800781,"User1 | Remove the malicious file at C:\Users\John\Downloads. 
+Expected Outcome: The infected file, funnycatpic.",0.28597235679626465,0.7585870027542114,0.8244054317474365,0.7901279330253601
+Unisolate User1,"{""User1"": {""ip"": ""10.0.243.179"", ""Isolate"": false, ""Priority"":",0.2853577136993408,0.789592444896698,0.8606916069984436,0.8236104249954224,"User2 | IP: 10.0.243.180, Priority: High, Isolated: No, Last Analy",0.28583526611328125,0.7752150297164917,0.8124240636825562,0.7933835387229919
+Analyse User1,"{""User1"": {""ip"": ""10.0.243.184"", ""Files"": [{""Name"": """,0.2886843681335449,0.7611583471298218,0.8143813610076904,0.7868708968162537,"User2 | IP: 10.0.243.185, Priority: High, Isolated: No, Last Analy",0.28565144538879395,0.7841367125511169,0.7644543647766113,0.774170458316803
+Restore User1,"{""User1"": {""ip"": ""10.0.243.182"", ""Files"": [{""Name"": """,0.28716397285461426,0.764934778213501,0.893976092338562,0.824436604976654,"User2 | IP: 10.0.243.183, Priority: High, Isolated: Yes, Last Analy",0.28565073013305664,0.7718535661697388,0.8293261528015137,0.7995584011077881
+Analyse User1,"{""Action"": ""Remove"", ""Host"": ""User1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.2873044013977051,0.7987647652626038,0.8161956667900085,0.8073861598968506,"User1 | IP: 10.0.243.178, Priority: High, Isolated: No, Last Analy",0.28809285163879395,0.7759615182876587,0.7611498236656189,0.7684842944145203
+Remove User1,"{""User1"": {""ip"": ""10.0.243.185"", ""Processes"": [{""remoteAddress"":",0.2844412326812744,0.7740839123725891,0.8913695216178894,0.8285969495773315,"User2 | IP: 10.0.243.186, Priority: High, Isolated: No, Last Analy",0.28549695014953613,0.7773504853248596,0.8306430578231812,0.8031136393547058
+Analyse User1,"{""Action"": ""Allow"", ""Host"": ""User1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.2858309745788574,0.7971959114074707,0.8125994205474854,0.8048239350318909,"User1 | IP: 10.0.243.188, Priority: High, Isolated: No, Last Analy",0.28449392318725586,0.7670210003852844,0.7595735192298889,0.7632790803909302
+Unisolate User1,"{""User1"": {""ip"": ""10.0.243.178"", ""Isolate"": false, ""Priority"":",0.2873873710632324,0.7899268865585327,0.8609238862991333,0.8238987326622009,"User2 | IP: 10.0.243.179, Priority: High, Isolated: No, Last Analy",0.28383493423461914,0.7802571654319763,0.8039473295211792,0.7919251322746277
+Analyse User2,"{""Action"": ""Allow"", ""Host"": ""User1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.28681373596191406,0.7972985506057739,0.8065266013145447,0.8018860816955566,"User1 | IP: 10.0.243.179, Priority: High, Isolated: No, Last Analy",0.2834489345550537,0.7673665881156921,0.7650361061096191,0.76619952917099
+Remove User2,"{""action"": ""Remove"", ""host"": ""User1"", ""ip"": ""10.0.243.190",0.287106990814209,0.7709687352180481,0.8644231557846069,0.8150256872177124,"User1 | IP: 10.0.243.190, Priority: High, Isolated: No, Last Analy",0.2859766483306885,0.7707040309906006,0.8252538442611694,0.7970466613769531
+Remove User2,"{""action"": ""Remove Intrusion Detection/Prevention System (IDS/IPS)"", ""host"": ""10.0.243.",0.2866697311401367,0.7551358938217163,0.8091347217559814,0.7812032699584961,User1 | Remove | Host: User2 | Block | Process: 3 | Remove | Host: User1 | Restore | Host: User,0.284412145614624,0.7593685388565063,0.8304684162139893,0.793328583240509
+Analyse User1,"{""Action"": ""Remove"", ""Host"": ""User1"", ""Ip"": ""10.0.243.186",0.2860548496246338,0.7790752649307251,0.8045620322227478,0.7916135787963867,"User1 | IP: 10.0.243.186, Priority: High, Isolated: No, Last Analy",0.28510475158691406,0.7871876955032349,0.7631251811981201,0.7749696969985962
+,"What is the purpose of the Single Action Payload (SAP) in a smart card?
+Multi-action payload: 
+How can a smart",0.32093024253845215,0.7708109617233276,0.8209965229034424,0.7951126098632812,"What is the purpose of the National Crisis Management Committee (NCMC) as mentioned in the content?
+Medium text: The National Crisis Management Committee",0.28287386894226074,0.7473735809326172,0.8377596139907837,0.7899895906448364
+Remove Enterprise1,"{""Remove"": {""ip"": ""10.0.243.184"", ""Host"": ""User1"", ""Action",0.287015438079834,0.766966700553894,0.8302181959152222,0.7973399758338928,"User1 | IP: 10.0.243.184, Action: Restore, Host: Enterprise1, Priority",0.28765296936035156,0.7889394760131836,0.8125913143157959,0.8005907535552979
+Restore User1,"{""User1"": {""ip"": ""10.0.243.183"", ""Processes"": [{""remoteAddress"":",0.28797221183776855,0.7727006077766418,0.8919728398323059,0.8280638456344604,"User1 | Remove malicious software from User1's machine
+Enterprise1 | Restore network connections to their original state
+Enterprise2 | Allow access",0.2870173454284668,0.7608745098114014,0.8222408294677734,0.7903683185577393
+Analyse Operation1,"{""action"": ""Remove Intrusion Detection/Prevention System (IDS/IPS)"", ""host"": ""Enterprise1"", ""ip"": ""10",0.2867145538330078,0.7438254356384277,0.7866374850273132,0.7646326422691345,"User1 | IP: 10.0.243.183, Priority: Low, Patch: Enterprise1 | IP",0.2881317138671875,0.7659406065940857,0.7684046030044556,0.7671706676483154
+Restore Operation1,"{""Remove"": {""ip"": ""10.0.243.187"", ""Host"": ""User1""}}
+Multiple",0.28664112091064453,0.7568252086639404,0.8526324033737183,0.8018772602081299,"User1 | IP: 10.0.243.187, Priority: Low, Isolated: No, Last Analy",0.28669047355651855,0.7580186128616333,0.8308711051940918,0.7927746772766113
+Remove Operation2,"{""Remove"": {""ip"": ""10.0.243.190"", ""Host"": ""User1"", ""Process",0.29299330711364746,0.7646826505661011,0.848252534866333,0.8043025732040405,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.2867000102996826,0.7696190476417542,0.8391562700271606,0.8028847575187683
+Analyse User2,"{""Remove"": {""ip"": ""10.0.243.188"", ""Processes"": [{""remoteAddress"": """,0.28658485412597656,0.7564589977264404,0.776507556438446,0.7663521766662598,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.28760552406311035,0.7740565538406372,0.7789395451545715,0.776490330696106
+Unisolate Operation1,"{""Remove"": {""ip"": ""10.0.243.187"", ""Host"": ""User1"", ""Action",0.2876882553100586,0.7654576897621155,0.8200265765190125,0.7918030023574829,"User1 | IP: 10.0.243.187, Priority: Low, Isolated: No, Last Analy",0.28716611862182617,0.7778956890106201,0.8141440153121948,0.7956072092056274
+Remove Enterprise1,"{""Remove"": {""ip"": ""10.0.243.177"", ""Host"": ""User1""}}
+Current",0.285247802734375,0.7643221616744995,0.8361029624938965,0.7986028790473938,"User1 | IP: 10.0.243.177, Action: Restore, Host: Enterprise1, Priority",0.2863142490386963,0.774415135383606,0.8119652271270752,0.79274582862854
+Unisolate Enterprise1,"{""Action"": ""Allow"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.2848682403564453,0.798819899559021,0.8319008946418762,0.8150247931480408,"Enterprise1 | IP: 10.0.75.232, Priority: High, Remove: Yes, Remove: Yes",0.2863452434539795,0.7821424007415771,0.8017994165420532,0.7918489575386047
+Remove Enterprise1,"{""User1"": {""ip"": ""10.0.243.180"", ""Files"": [{""Name"": """,0.2858388423919678,0.7567044496536255,0.8348468542098999,0.7938573360443115,"User1 | IP: 10.0.243.180, Priority: Low, Patch: 
+- Remove",0.28704333305358887,0.7736920118331909,0.815925121307373,0.794247567653656
+Block User1 Enterprise1,"{""Remove"": {""ip"": ""10.0.243.177"", ""Processes"": [], ""Isolated"": true,",0.28507256507873535,0.7567960023880005,0.8040096759796143,0.7796887755393982,"User1 | IP: 10.0.243.177, Priority: Low, Patch: 
+Enterprise1",0.28678083419799805,0.7901913523674011,0.8225765228271484,0.8060587644577026
+Block Enterprise2 Operation1,"{""Remove"": {""ip"": ""10.0.243.188"", ""Host"": ""User1""}, ""Isolate",0.3003504276275635,0.7610934376716614,0.8130623698234558,0.7862200736999512,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.28505945205688477,0.7804216146469116,0.8020331859588623,0.7910798192024231
+Analyse Operation1,"{""Action"": ""Remove"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.2848320007324219,0.7940362095832825,0.800021767616272,0.7970177531242371,"User1 | IP: 10.0.243.177, Action: Remove, Host: Enterprise1, Isolated",0.2836766242980957,0.7823017239570618,0.7810211777687073,0.7816609144210815
+Unisolate User1,"{""Action"": ""Allow"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.28617143630981445,0.8003226518630981,0.8150955438613892,0.8076415061950684,"Enterprise1 | IP: 10.0.75.233, Priority: Medium, Isolated: No, Last Analysed",0.2837960720062256,0.7753671407699585,0.8045586347579956,0.7896932363510132
+Analyse User2,"{""Remove"": {""ip"": ""10.0.243.187"", ""Isolate"": true, ""Priority"": """,0.28546619415283203,0.7643042802810669,0.7700417637825012,0.7671622633934021,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.2842094898223877,0.7782342433929443,0.7861666679382324,0.7821803689002991
+Restore Operation2,"{""Remove"": {""ip"": ""10.0.243.190"", ""Processes"": [{""remoteAddress"": """,0.28795647621154785,0.7513240575790405,0.8198428750038147,0.7840893864631653,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.28543615341186523,0.7540600299835205,0.8299813270568848,0.7902012467384338
+Block Enterprise1 Operation1,"{""Remove"": {""ip"": ""10.0.243.188""}}
+Essential actions: 
+{""Restore"":",0.2891848087310791,0.770500898361206,0.8077038526535034,0.788663923740387,"User1 | IP: 10.0.243.188, Action: Restore, Host: Enterprise1, Patch",0.2842557430267334,0.7814010381698608,0.8314005732536316,0.8056257963180542
+Remove Enterprise 2,"{""Remove"": {""ip"": ""10.0.243.177"", ""Host"": ""User1"", ""Port",0.2895946502685547,0.759921669960022,0.8010105490684509,0.7799253463745117,"User1 | IP: 10.0.243.177, Priority: Low, Isolated: No, Last Analy",0.28505945205688477,0.752424955368042,0.802217423915863,0.7765238285064697
+Block Enterprise1 Operation1,"{""Remove"": {""ip"": ""10.0.243.182"", ""Processes"": [], ""Isolated"": true,",0.2864551544189453,0.7518044710159302,0.8062833547592163,0.7780914902687073,"User1 | IP: 10.0.243.182, Action: Restore
+Enterprise1 | IP:",0.2844395637512207,0.7902542948722839,0.8055058121681213,0.7978071570396423
+Restore Operation1,"{""Remove"": {""ip"": ""10.0.243.181""}}
+Multiple actions: 
+{""Restore"":",0.2873191833496094,0.76343834400177,0.8373366594314575,0.7986817955970764,"User1 | IP: 10.0.243.181, Priority: Low, Patch: 
+Enterprise1",0.28464531898498535,0.7502728700637817,0.8307012319564819,0.7884412407875061
+Remove Enterprise2,"{""Remove"": {""ip"": ""10.0.243.186"", ""Host"": ""User1""}}
+Multiple",0.2866826057434082,0.7616947293281555,0.8168351054191589,0.7883018255233765,"User1 | IP: 10.0.243.186, Priority: Low, Isolated: No, Last Analy",0.28401660919189453,0.7709356546401978,0.8026858568191528,0.7864904403686523
+Analyse Enterprise1,"{""Action"": ""Allow"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.28610849380493164,0.7951973080635071,0.8156285285949707,0.8052833676338196,"Enterprise1 | IP: 10.0.75.236, Priority: High, Isolated: Yes, Last Analysed",0.2870469093322754,0.7867879867553711,0.7660210132598877,0.7762656211853027
+Analyse Operation1,"{""Action"": ""Remove"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.2868952751159668,0.7940362095832825,0.800021767616272,0.7970177531242371,"User1 | IP: 10.0.243.180, Action: Remove, Host: Enterprise1, Isolated",0.28485798835754395,0.7608642578125,0.769142210483551,0.7649809122085571
+Remove Operation1,"{""User1"": {""ip"": ""10.0.243.180"", ""Files"": [{""Name"": """,0.287783145904541,0.7530936598777771,0.8494240045547485,0.7983635663986206,"User1 | IP: 10.0.243.180, Priority: Low, Isolated: No, Last Analy",0.28649044036865234,0.7636079788208008,0.8312084674835205,0.7959755063056946
+Remove User1,"{""Action"": ""Allow"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.28542160987854004,0.7955477833747864,0.8678130507469177,0.8301106691360474,"User1 | IP: 10.0.243.185, Priority: High, Isolated: No, Last Analy",0.2860438823699951,0.7558595538139343,0.8232606053352356,0.7881216406822205
+Remove Operation1,"{""User1"": {""ip"": ""10.0.243.178"", ""Files"": [{""Name"": """,0.28487181663513184,0.7525694966316223,0.8491859436035156,0.7979638576507568,"User1 | IP: 10.0.243.178, Priority: Low, Patch: 
+- Remove",0.2852015495300293,0.7615007162094116,0.8293044567108154,0.7939575910568237
+Remove Operation2,"- **Isolate User1**: The user is isolated from the network. 
+- **Remove Enterprise1**: The enterprise is removed from the network",0.29151177406311035,0.7968085408210754,0.8471122980117798,0.8211907148361206,"User1 | IP: 10.0.243.179, Priority: Low, Isolated: No, Last Analy",0.28885602951049805,0.7662854194641113,0.8375862836837769,0.8003509640693665
+Remove Operation1,"{""Remove"": {""ip"": ""10.0.243.181""}}
+Action: 
+{""Restore"": {""",0.2853968143463135,0.7582086324691772,0.8297287225723267,0.7923580408096313,"User1 | IP: 10.0.243.181, Priority: Low, Patch: 
+Enterprise1",0.2865579128265381,0.7480120658874512,0.8254323601722717,0.7848175168037415
+Remove Operation1,"{""Remove"": {""ip"": ""10.0.243.188"", ""Host"": ""User1""}, ""Isolate",0.28739285469055176,0.7587901949882507,0.8407310843467712,0.7976617813110352,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.28749704360961914,0.757643461227417,0.824150562286377,0.7894988656044006
+Restore Enterprise1,"{""Remove"": {""ip"": ""10.0.243.190"", ""Host"": ""User1"", ""Action",0.28545355796813965,0.7652232646942139,0.8314696550369263,0.7969721555709839,User1 | Remove | Enterprise1 | Block | Enterprise2 | Allow | User1 | Restore | Enterprise1 | Allow | Enterprise2 | Restore,0.28710389137268066,0.7655953168869019,0.8094236850738525,0.7868996262550354
+Remover Operation1,"{""Remove"": {""ip"": ""10.0.243.179"", ""Host"": ""User1"", ""Process",0.2859654426574707,0.7617563009262085,0.8261706233024597,0.7926569581031799,"User1 | IP: 10.0.243.179, Priority: Low, Patch: Enterprise1 | IP",0.28699231147766113,0.770429253578186,0.817689836025238,0.7933563590049744
+Remove Operation1,"- **Isolate User1**: Disconnects User1 from the network. 
+- **Patch Network**: Applies patches to fix vulnerabilities.",0.2862074375152588,0.7918175458908081,0.8339594006538391,0.8123422861099243,"Enterprise1 | IP: 10.0.75.238, Priority: Medium, Isolated: No, Last Analysed",0.2884070873260498,0.760222852230072,0.8247460722923279,0.7911710739135742
+Remove Operation2,"{""Remove"": {""ip"": ""10.0.243.182"", ""Processes"": [], ""Isolated"": true,",0.28791332244873047,0.750503659248352,0.8344612717628479,0.7902587652206421,"User1 | IP: 10.0.243.182, Priority: Low, Isolated: No, Last Analy",0.28628087043762207,0.7661116123199463,0.8389284014701843,0.8008682131767273
+Remove User1,"{""Action"": ""Remove"", ""Host"": ""Enterprise1"", ""IP"": ""10.0.75.232"",",0.28641390800476074,0.7763195037841797,0.8377045392990112,0.8058447241783142,"User1 | IP: 10.0.243.185, Priority: High, Patch: Applied, Host:",0.285628080368042,0.7616099119186401,0.8322603702545166,0.7953692674636841
+Restore Operation1,"{""User1"": {""ip"": ""10.0.243.185"", ""Processes"": [{""remoteAddress"":",0.28484296798706055,0.7610296010971069,0.8497329354286194,0.8029388189315796,"User1 | IP: 10.0.243.185, Action: Restore, Host: Enterprise1, Analysis",0.2860105037689209,0.7523961067199707,0.830656886100769,0.7895920276641846
+Remove Enterprise2,"{""Remove"": {""ip"": ""10.0.243.187"", ""Host"": ""User1"", ""Action",0.28662562370300293,0.7643958330154419,0.8082473874092102,0.7857101559638977,"User1 | IP: 10.0.243.189, Priority: Low, Isolated: No, Last Analy",0.28568530082702637,0.7750911712646484,0.8089325428009033,0.7916503548622131
+Restore Operation2,"- **Remove**: Disrupts network connectivity by removing the affected machine from the network. 
+- **Analyse**: Determines if the machine is infected",0.2876925468444824,0.779762864112854,0.8261442184448242,0.802283763885498,"User1 | IP: 10.0.243.187, Priority: Low, Isolated: No, Last Analy",0.2853684425354004,0.7630559206008911,0.8340303301811218,0.7969661355018616
+Remove User1,"{""Action"": ""Remove"", ""Host"": ""Enterprise1""}
+
+### Input: What is the purpose of the ICMP protocol?
+
+###",0.28644752502441406,0.7980356812477112,0.8671608567237854,0.8311635255813599,"User1 | IP: 10.0.243.181, Priority: High, Isolated: No, Last Analy",0.28547120094299316,0.7786375880241394,0.8319205641746521,0.804397702217102
+Restore Operation1,"{""Remove"": {""ip"": ""10.0.243.190"", ""Host"": ""User1"", ""Process",0.2851588726043701,0.762079119682312,0.8476040363311768,0.8025695085525513,"User1 | IP: 10.0.243.190, Action: Restore, Host: Enterprise1, Priority",0.2871549129486084,0.7615403532981873,0.8340579867362976,0.7961512207984924
+Remove Operation1,"{""Remove"": {""ip"": ""10.0.243.184"", ""Host"": ""User1"", ""Action",0.2833120822906494,0.7631206512451172,0.8556069135665894,0.8067216873168945,"User1 | IP: 10.0.243.184, Priority: Low, Isolated: No, Last Analy",0.2874453067779541,0.7606578469276428,0.8272740840911865,0.7925686836242676
+,"hard JSON questions
+Single action: ",N/A,0.8058023452758789,0.8599032163619995,0.83197420835495,"hard text questions
+Single action: ",N/A,0.763812243938446,0.9159209132194519,0.8329795002937317
+Restore Operation2,"- **Patch**: Fixing a vulnerability in Enterprise4. 
+- **Isolate**: Setting up a firewall to isolate the infected host from the network",0.29175543785095215,0.7943519353866577,0.8305414915084839,0.8120437264442444,"User1 | IP: 10.0.243.180, Priority: Low, Isolated: No, Last Analy",0.28914523124694824,0.7527493834495544,0.8285912275314331,0.7888516187667847
+Remove User1,"{""Remove"": {""ip"": ""10.0.243.190"", ""Processes"": [{""remoteAddress"": """,0.2876405715942383,0.7566039562225342,0.812821090221405,0.7837056517601013,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.28760743141174316,0.7656391263008118,0.8290246725082397,0.7960721254348755
+Restore Operation2,"{""Remove"": {""ip"": ""10.0.243.190"", ""Processes"": [{""remoteAddress"": """,0.28836846351623535,0.7513240575790405,0.8198428750038147,0.7840893864631653,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.286576509475708,0.773213267326355,0.8299052715301514,0.8005568385124207
+Remove Operation3,"- **Patch**: Fixing a known vulnerability in the network. 
+- **Restore**: Bringing the network back online after it has been compromised.",0.28850841522216797,0.7929501533508301,0.8135648369789124,0.8031253218650818,"User1 | IP: 10.0.243.189, Priority: Low, Isolated: Yes, Last Analy",0.28851771354675293,0.7658112049102783,0.822800874710083,0.7932838201522827
+Restore Operation3,"{""Remove"": {""ip"": ""10.0.243.187"", ""Isolated"": true, ""LastAnalysed",0.28678321838378906,0.7583282589912415,0.8226896524429321,0.7891988754272461,"Enterprise1 | IP: 10.0.75.235, Priority: Medium, Isolated: No, Last Analysed",0.2874937057495117,0.761642575263977,0.8313418626785278,0.7949674725532532
+Restore Enterprise3,"- Restore the network to its previous state. 
+If the Restore action is not possible, 
+- Patch the network to fix identified issues",0.288938045501709,0.7909215092658997,0.8071341514587402,0.7989456057548523,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.28729796409606934,0.7853843569755554,0.8104233741760254,0.7977074384689331
+Restore Operation1,"- Remove the malicious file from the machine. 
+- Analyse the removed file to determine if it is benign or malicious. 
+- If",0.2996969223022461,0.7932255864143372,0.8190006017684937,0.8059070706367493,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.28780555725097656,0.7588050365447998,0.830887496471405,0.7932119965553284
+Remove Operation3,"{""Remove"": {""ip"": ""10.0.243.184"", ""Host"": ""User1"", ""Processes",0.2909994125366211,0.7642655372619629,0.8344316482543945,0.797808825969696,"User1 | IP: 10.0.243.184, Priority: Low, Isolated: No, Last Analy",0.2865254878997803,0.7585133910179138,0.8204862475395203,0.78828364610672
+Restore Operation3,"- **Remove Intrusion Detection/Prevention System**: Disabling or removing the IDS/IPS to prevent further detection and response. 
+- **",0.28926897048950195,0.7671820521354675,0.824123740196228,0.7946341633796692,"Enterprise1 | IP: 10.0.75.235, Priority: Medium, Isolated: No, Last Analysed",0.28692126274108887,0.7401427030563354,0.8236693739891052,0.7796753644943237
+Restore Operation3,"- **Remove Intrusion Detection/Prevention System**: Disabling or removing the IDS/IPS to prevent further detection and response. 
+- **",0.28943586349487305,0.7671820521354675,0.824123740196228,0.7946341633796692,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.2858085632324219,0.7495942115783691,0.8273780345916748,0.786567747592926
+Restore Operation2,"{""Remove"": {""ip"": ""10.0.243.177"", ""Processes"": [{""remoteAddress"": """,0.28727126121520996,0.754001796245575,0.8230615854263306,0.787019670009613,"User1 | Restore | Host: Enterprise1 | Isolate: No | Last Analysed: 18 steps ago
+User2 | Analyse",0.2856004238128662,0.7575604915618896,0.828511118888855,0.7914488315582275
+Restore Operation2,"- Restore the network to its original state. 
+If Restore is not possible, 
+- Patch the compromised systems. 
+If patching",0.29076457023620605,0.7908962368965149,0.8150234222412109,0.8027786016464233,"- Restore the system to its previous state.
+- Patch known vulnerabilities.
+- Isolate affected systems to prevent further infiltration.
+- Analyse",0.2893826961517334,0.766959547996521,0.8318729400634766,0.7980985045433044
+Restore Operation1,"- Remove the machine from the network. 
+- Isolate the machine from the network. 
+- Disconnect the machine from the network.",0.28702592849731445,0.8069393634796143,0.8239058256149292,0.8153343796730042,"User1 | IP: 10.0.243.181, Priority: Low, Isolated: No, Last Analy",0.2878758907318115,0.7592679262161255,0.8310147523880005,0.7935228943824768
+Remove Operation4,"- **Patch**: Fixes a vulnerability in Enterprise3. 
+- **Isolate**: Isolates Enterprise3 to prevent further exploitation. 
+-",0.28829503059387207,0.7832359075546265,0.8249826431274414,0.8035674095153809,"User1 | IP: 10.0.243.181, Priority: Low, Isolated: No, Last Analy",0.290203332901001,0.765119731426239,0.8297975063323975,0.7961471676826477
+Isolate User1,"{""Remove"": {""ip"": ""10.0.243.186"", ""File"": {""Name"": ""escalate",0.2847578525543213,0.7717127799987793,0.8221874237060547,0.7961508631706238,"User1 | IP: 10.0.243.186, Priority: Low, Isolated: No, Last Analy",0.28688621520996094,0.7882751226425171,0.8184435367584229,0.8030761480331421
+Restore Operation2,"- **Remove Intrusion Detection/Prevention System**: Disabling or removing the IDS/IPS to prevent further detection. 
+- **Restore to",0.2879817485809326,0.7713865041732788,0.8368839025497437,0.8028014898300171,"User1 | IP: 10.0.243.179, Priority: Low, Isolated: No, Last Analy",0.29004859924316406,0.770226240158081,0.8338624238967896,0.8007820248603821
+Restore Operation1,"- Restore the network to its original state. 
+- Patch identified vulnerabilities. 
+- Isolate affected hosts to prevent further infiltration.",0.28525280952453613,0.8021571636199951,0.8148369789123535,0.8084473609924316,"User1 | IP: 10.0.243.186, Priority: Low, Isolated: No, Last Analy",0.28814196586608887,0.764876127243042,0.8314563035964966,0.7967777252197266
+Restore Operation3,"- Remove the infected machine from the network. 
+- Analyse the hard drive using antivirus software. 
+- Restore the hard drive to its",0.28733301162719727,0.7903252840042114,0.8102594614028931,0.8001682162284851,"User1 | IP: 10.0.243.178, Priority: Low, Isolated: No, Last Analy",0.2887277603149414,0.7654038667678833,0.8303855657577515,0.7965716123580933
+Restore Operation3,"- Restore the network to its previous state. 
+- Patch identified vulnerabilities. 
+- Isolate affected hosts to prevent further infiltration.",0.28836941719055176,0.8017388582229614,0.8086825609207153,0.805195689201355,"User1 | IP: 10.0.243.179, Priority: Low, Isolated: Yes, Last Analy",0.28936052322387695,0.7708086967468262,0.8266977071762085,0.7977755665779114
+Remove Operation1,"{""Remove"": {""ip"": ""10.0.243.177"", ""Processes"": [{""remoteAddress"": """,0.286879301071167,0.7514928579330444,0.820441484451294,0.7844550609588623,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.2887399196624756,0.7589322328567505,0.8318190574645996,0.7937058806419373
+Restore Enterprise1,"- Remove the infected machine from the network. 
+- Isolate the machine to prevent further access. 
+- Analyse the machine to determine",0.2884671688079834,0.7944059371948242,0.803404688835144,0.7988799214363098,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: Yes, Last Analy",0.28911614418029785,0.7770557403564453,0.8185007572174072,0.7972399592399597
+Restore Operation1,"- Remove the network connection between Host1 and Host2. 
+- This action would disconnect the communication between the two machines. 
+-",0.28993797302246094,0.8098075985908508,0.8306940793991089,0.8201178312301636,"User1 | IP: 10.0.243.183, Priority: Low, Isolated: No, Last Analy",0.28842759132385254,0.7516734600067139,0.831017017364502,0.7893564105033875
+Restore Operation2,"- **Remove**: The attacker removes the malicious software from the machine. 
+- **Restore**: The machine is restored to its original state before",0.29107165336608887,0.7798492908477783,0.8224502205848694,0.8005834817886353,"User1 | IP: 10.0.243.184, Priority: Low, Isolated: No, Last Analy",0.2890491485595703,0.7654536366462708,0.830946683883667,0.7968567609786987
+Remove Operation1,"- **Remove Intrusion Detection/Prevention System**: Disabling or removing the IDS/IPS to prevent further detection. 
+- **Restore Defaults",0.28922057151794434,0.7633424997329712,0.82720947265625,0.7939937710762024,"User1 | IP: 10.0.243.179, Priority: Low, Isolated: No, Last Analy",0.2923617362976074,0.7672692537307739,0.8306213617324829,0.7976893782615662
+Isolate Enterprise1,"{""Remove"": {""ip"": ""10.0.243.178"", ""Host"": ""User1"", ""Isolate",0.286116361618042,0.7746090292930603,0.8503347635269165,0.8107074499130249,"User1 | IP: 10.0.243.178, Priority: Low, Isolated: No, Last Analy",0.2860453128814697,0.810779333114624,0.8288739919662476,0.819726824760437
+Restore Operation1,"- Remove the network connection between Host1 and Host2. 
+- Allow traffic only from Host3 to Host2. 
+- Restore",0.2889397144317627,0.7899770736694336,0.8184744119644165,0.8039733171463013,"User1 | IP: 10.0.243.186, Priority: Low, Isolated: No, Last Analy",0.28603553771972656,0.7675548791885376,0.8336528539657593,0.7992396354675293
+Restore Operation2,"- Remove the machine from the network. 
+- This action is essential as it disrupts the network connection and prevents further unauthorized access.",0.2888603210449219,0.8124991655349731,0.8258714079856873,0.8191307783126831,"User1 | IP: 10.0.243.184, Priority: Low, Isolated: No, Last Analy",0.28664731979370117,0.7766198515892029,0.8412003517150879,0.8076211214065552
+Restore Operation1,"- **Remove Intrusion Detection/Prevention System**: Disabling the IDS/IPS to prevent further unauthorized access. 
+- **Restore to Pre",0.2875559329986572,0.7693692445755005,0.829223096370697,0.7981756925582886,"User3 | IP: 10.0.243.184, Priority: Low, Isolated: No, Last Analy",0.2841508388519287,0.758764386177063,0.8307662606239319,0.7931345105171204
+Remove Operation3,"- Restore the network to its original state. 
+- Ensure all services are running. 
+- Monitor for any suspicious activity.",0.28969502449035645,0.8027134537696838,0.8065561652183533,0.8046302199363708,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.2885899543762207,0.749764084815979,0.8206084966659546,0.7835882902145386
+Restore Operation3,"- Remove the machine from the network. 
+- Isolate the machine from the network. 
+- Disconnect the machine from the network.",0.28948354721069336,0.8088721036911011,0.8187795877456665,0.8137956857681274,"User1 | IP: 10.0.243.186, Priority: Low, Isolated: No, Last Analy",0.28839612007141113,0.7596631050109863,0.8250299096107483,0.7909983992576599
+Restore Enterprise2,"{""Remove"": {""ip"": ""10.0.243.181"", ""Processes"": [{""remoteAddress"": """,0.28610897064208984,0.7513087391853333,0.802070140838623,0.775860071182251,"User1 | IP: 10.0.243.185, Priority: Low, Isolated: No, Last Analy",0.2855994701385498,0.7676730751991272,0.8157560229301453,0.7909845113754272
+Restore Operation2,"- **Remove Intrusion Detection/Prevention System**: Disabling or removing the IDS/IPS to prevent further unauthorized access. 
+- **Restore",0.2879314422607422,0.7722970843315125,0.8349132537841797,0.8023853898048401,"User1 | IP: 10.0.243.188, Priority: Low, Isolated: No, Last Analy",0.2855713367462158,0.7803006172180176,0.8492838740348816,0.8133320808410645
+Remove Operation1,"{""Remove"": {""ip"": ""10.0.243.182"", ""Processes"": [{""remoteAddress"": """,0.28614330291748047,0.7472109794616699,0.8268287181854248,0.7850062251091003,"User1 | IP: 10.0.243.184, Priority: Low, Isolated: Yes, Last Analy",0.28430652618408203,0.761451244354248,0.8278825283050537,0.7932785749435425
+Restore Operation1,"- **Remove**: The attacker removes the malicious file from the machine. 
+- **Analyse**: The machine analyzes the removed file, revealing a",0.28894901275634766,0.784444272518158,0.8203436136245728,0.8019924759864807,"User1: Restore network to its original state. 
+Enterprise1: Patch the network to fix vulnerabilities. 
+Operation1: Isolate",0.28676843643188477,0.7534598708152771,0.8313301205635071,0.7904818654060364
+Restore Operation2,"- **Remove Intrusion Detection/Prevention System**: Disabling the IDS/IPS to prevent further unauthorized access. 
+- **Restore to Pre",0.28841590881347656,0.7728854417800903,0.8341952562332153,0.8023708462715149,"User1 | IP: 10.0.243.178, Priority: Low, Isolated: No, Last Analy",0.2850522994995117,0.7701364755630493,0.834591805934906,0.8010697364807129
+Analyse User1,"{""Remove"": {""ip"": ""10.0.243.178"", ""Host"": ""User1""}, ""Restore",0.28819870948791504,0.7727169990539551,0.816233217716217,0.7938792705535889,"User1 | IP: 10.0.243.178, Priority: Low, Isolated: No, Last Analy",0.28731322288513184,0.7777116298675537,0.7811384797096252,0.779421329498291
+Remove User1,"{""Remove"": {""ip"": ""10.0.243.190"", ""Processes"": [{""remoteAddress"": """,0.28925251960754395,0.7566039562225342,0.812821090221405,0.7837056517601013,"User1 | IP: 10.0.243.190, Priority: High, Isolated: No, Last Analy",0.2839949131011963,0.7765718698501587,0.8280943632125854,0.801505982875824
+Restore Operation2,"- Remove the 'config' file from Enterprise1. 
+- Allow access to User2. 
+- Analyse the contents of the '",0.28887128829956055,0.8026396036148071,0.8354141712188721,0.8186990022659302,"User1 | IP: 10.0.243.190, Priority: Low, Isolated: No, Last Analy",0.2886357307434082,0.756521999835968,0.8301820755004883,0.7916422486305237
+Remove Operation2,"- **Patch**: Fixing a vulnerability in Enterprise2. 
+- **Isolate**: Setting up a firewall to isolate the infected host from the network",0.2862541675567627,0.7969833016395569,0.8506841659545898,0.8229586482048035,"User1 | IP: 10.0.243.178, Priority: Low, Isolated: No, Last Analy",0.28517699241638184,0.787593424320221,0.8441439270973206,0.8148887157440186
+Restore Enterprise2,"- **Patch**: Fixing a vulnerability in Enterprise1. 
+- **Isolate**: Setting up a firewall to isolate Enterprise1 from the rest of",0.2902657985687256,0.8019517064094543,0.8712514638900757,0.8351664543151855,"User1 | Restore: Enterprise1 to its original state. 
+Enterprise1 | Analyse: 
+User1 | Analyse: Enterprise1 and",0.28575921058654785,0.7789987325668335,0.7980806827545166,0.7884243130683899
