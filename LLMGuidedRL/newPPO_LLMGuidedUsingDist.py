@@ -662,10 +662,9 @@ if __name__=="__main__":
                      #policyLR=lr,valueLR=criticLR,policyClip=policyClip, criticGradClip=criticGradClip, entropyCoef=entropyCoef)
     rewards=[]
 
-    for y in range(0,1):
-        groupName=f"LLMOptimizedDist_NoTemp{y}_Decay.995EveryEpoch"
-        for i in range(0,10):
-            #wandb.init(project="ThesisFigures",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
-            startTime=time.time()
-            rewards.append(newGame.playRound(saveIteration=i))
-            #wandb.finish()
+    #groupName=f"ChangeToWanDBGroupName"
+    for i in range(0,10):
+        #wandb.init(project="ChangeToWanDBProject",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
+        startTime=time.time()
+        rewards.append(newGame.playRound(saveIteration=i))
+        #wandb.finish()

@@ -658,10 +658,10 @@ if __name__=="__main__":
     newGame=PlayGame(numEps=30000, llmHelp=None, batchSize=batchSize,trgInterval=trgInterval,policyLR=lr,valueLR=lr,
                      policyClip=policyClip, criticGradClip=criticGradClip, entropyCoef=entropyCoef)
     rewards=[]
-    for y in range(0,1):
-        groupName=f"OptimizedAuxLossAndActionMaskFinalEntropy_0.25decayafter130000"
-        for i in range(0,10):
-            ##wandb.init(project="ThesisFigures",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
-            startTime=time.time()
-            rewards.append(newGame.playRound(saveIteration=i))
-            ##wandb.finish()
+
+    #groupName="ChangeToWandBGroupName"
+    for i in range(0,10):
+        ##wandb.init(project="ChangeToWandBProject",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
+        startTime=time.time()
+        rewards.append(newGame.playRound(saveIteration=i))
+        ##wandb.finish()

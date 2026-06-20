@@ -36,7 +36,7 @@ from customWrapper import CustomBlueWrapper
 
 
 ##wandbLogDict={}
-groupName="PPOFeatureSpaceModification_OneHotEncodedAndRewardShaping_GradDecay"
+# groupName="ChangeToWandBGroupName"
 
 def getLRScheduler(optimizer,initialLR,minLR,decayRate):
     lrLambda = lambda epoch: max(decayRate**epoch, minLR/initialLR)
@@ -559,7 +559,7 @@ if __name__=="__main__":
     rewards=[]
 
     for i in range(0,1):
-        ##wandb.init(project="ThesisFigures",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
+        ##wandb.init(project="ChangeToWandBProject",group=groupName,name=f"run{i}",config={"Algorithm": groupName}, mode="offline", id=f"{groupName}_Run{i}_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}")
         startTime=time.time()
         rewards.append(newGame.playRound(saveIteration=i))
         ##wandb.finish()
